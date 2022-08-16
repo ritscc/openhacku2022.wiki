@@ -15,11 +15,30 @@ GET
 <details>
 <summary>注文</summary>
 
-### 注文API
+### 注文作成API
 
 ```
 POST
 /api/shops/{shop_id}/orders
+```
+
+### 注文履歴取得API
+
+```
+GET
+/api/shops/{shop_id}/orders/me
+```
+
+</details>
+
+<details>
+<summary>取引</summary>
+
+### ログアウトAPI
+
+```
+POST
+/api/logout
 ```
 
 </details>
