@@ -22,13 +22,6 @@ POST
 /api/shops/{shop_id}/orders
 ```
 
-### 注文履歴取得API
-
-```
-GET
-/api/shops/{shop_id}/orders/me
-```
-
 </details>
 
 <details>
@@ -46,6 +39,13 @@ POST
 ```
 POST
 /api/logout
+```
+
+### 取引取得API
+
+```
+GET
+/api/shops/{shop_id}/transaction/me
 ```
 
 </details>
