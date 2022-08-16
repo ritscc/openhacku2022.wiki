@@ -1,19 +1,16 @@
 ## 顧客向けAPI
 
-### ◇ 認証
-
 <details>
-<summary>ログインAPI</summary>
+<summary>認証</summary>
+
+#### ログインAPI
 
 ```
 POST
 /api/login
 ```
 
-</details>
-
-<details>
-<summary>ログアウトAPI</summary>
+#### ログアウトAPI
 
 ```
 POST
@@ -22,22 +19,22 @@ POST
 
 </details>
 
-### ◇ ユーザ
-
 <details>
-<summary>ログインユーザプロフィールAPI</summary>
+<summary>ユーザ</summary>
+
+#### プロフィール取得API
 
 ```
-POST
+GET
 /api/users/me
 ```
 
 </details>
 
-### ◇ メニュー
-
 <details>
-<summary>メニューリスト取得API</summary>
+<summary>メニュー</summary>
+
+#### メニューリスト取得API
 
 ```
 GET
@@ -46,49 +43,24 @@ GET
 
 </details>
 
-<details>
-<summary>メニュー取得API</summary>
-
-```
-GET
-/api/shops/{shop_id}/menus/{menu_id}
-```
-
-</details>
-
 ## 店舗向けAPI
 
-### ◇ 認証
-
 <details>
-<summary>ログインAPI</summary>
+<summary>認証</summary>
+
+#### ログインAPI
 
 ```
 POST
 /api/admin/login
 
 {
-  code: String,
-  password: String,
+  code: 店舗コード（String）,
+  password: パスワード(String),
 }
 ```
 
-</details>
-
-<details>
-<summary>ログアウトAPI</summary>
-
-```
-POST
-/api/admin/logout
-```
-
-</details>
-
----
-
-<details>
-<summary>ユーザ</summary>
+#### ログアウトAPI
 
 ```
 POST
