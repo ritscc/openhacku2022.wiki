@@ -110,6 +110,7 @@ DELETE
 ```
 PUT
 /api/admin/shops/{shop_id}/orders/{order_id}/menus/{menu_id}
+```
 
 </details>
 
