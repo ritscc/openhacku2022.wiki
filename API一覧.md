@@ -68,3 +68,29 @@ POST
 ```
 
 </details>
+
+<details>
+<summary>メニュー</summary>
+
+#### メニューリスト取得API
+
+```
+GET
+/api/admin/shops/{shop_id}/menus
+```
+
+#### メニュー作成API
+
+```
+POST
+/api/admin/shops/{shop_id}/menus
+```
+
+#### メニュー削除API
+
+```
+DELETE
+/api/admin/shops/{shop_id}/menus/{menu_id}
+```
+
+</details>
