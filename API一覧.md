@@ -101,3 +101,14 @@ DELETE
 ```
 
 </details>
+
+<details>
+<summary>取引</summary>
+
+### 取引一覧取得API
+
+```
+GET
+/api/admin/shops/{shop_id}/transactions
+```
+</details>
