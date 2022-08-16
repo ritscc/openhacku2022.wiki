@@ -12,6 +12,18 @@ GET
 
 </details>
 
+<details>
+<summary>注文</summary>
+
+### 注文API
+
+```
+POST
+/api/shops/{shop_id}/orders
+```
+
+</details>
+
 ## 店舗向けAPI
 
 <details>
