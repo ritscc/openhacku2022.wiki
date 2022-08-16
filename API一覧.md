@@ -1,39 +1,5 @@
 ## 顧客向けAPI
 
-<details>
-<summary>認証</summary>
-
-#### ログインAPI
-
-```
-POST
-/api/login
-```
-
-#### ログアウトAPI
-
-```
-POST
-/api/logout
-```
-
-</details>
-
-<details>
-<summary>ユーザ</summary>
-
-#### プロフィール取得API
-
-```
-GET
-/api/users/me
-```
-
-</details>
-
-<details>
-<summary>メニュー</summary>
-
 #### メニューリスト取得API
 
 ```
