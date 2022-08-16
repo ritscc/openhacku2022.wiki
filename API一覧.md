@@ -34,6 +34,13 @@ GET
 <details>
 <summary>取引</summary>
 
+### ログインAPI
+
+```
+POST
+/api/login
+```
+
 ### ログアウトAPI
 
 ```
