@@ -123,7 +123,7 @@ PUT
 GET
 /api/admin/shops/{shop_id}/transactions
 ```
-### 取引取得API
+#### 取引取得API
 
 ```
 GET
