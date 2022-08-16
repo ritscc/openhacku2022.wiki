@@ -15,7 +15,7 @@ GET
 <details>
 <summary>注文</summary>
 
-### 注文作成API
+#### 注文作成API
 
 ```
 POST
@@ -27,21 +27,21 @@ POST
 <details>
 <summary>取引</summary>
 
-### ログインAPI
+#### ログインAPI
 
 ```
 POST
 /api/login
 ```
 
-### ログアウトAPI
+#### ログアウトAPI
 
 ```
 POST
 /api/logout
 ```
 
-### 取引取得API
+#### 取引取得API
 
 ```
 GET
@@ -105,7 +105,7 @@ DELETE
 <details>
 <summary>注文</summary>
 
-### 注文ステータス変更API
+#### 注文ステータス変更API
 
 ```
 PUT
@@ -117,7 +117,7 @@ PUT
 <details>
 <summary>取引</summary>
 
-### 取引一覧取得API
+#### 取引一覧取得API
 
 ```
 GET
