@@ -103,6 +103,17 @@ DELETE
 </details>
 
 <details>
+<summary>注文</summary>
+
+### 注文ステータス変更API
+
+```
+PUT
+/api/admin/shops/{shop_id}/orders/{order_id}/menus/{menu_id}
+
+</details>
+
+<details>
 <summary>取引</summary>
 
 ### 取引一覧取得API
