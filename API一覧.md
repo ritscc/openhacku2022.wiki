@@ -84,3 +84,15 @@ POST
 ```
 
 </details>
+
+---
+
+<details>
+<summary>ユーザ</summary>
+
+```
+POST
+/api/admin/logout
+```
+
+</details>
