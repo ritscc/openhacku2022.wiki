@@ -111,4 +111,11 @@ DELETE
 GET
 /api/admin/shops/{shop_id}/transactions
 ```
+### 取引取得API
+
+```
+GET
+/api/admin/shops/{shop_id}/transactions/{transaction_id}
+```
+
 </details>
