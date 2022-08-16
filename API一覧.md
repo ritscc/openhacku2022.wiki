@@ -1,5 +1,8 @@
 ## 顧客向けAPI
 
+<details>
+<summary>メニュー</summary>
+
 #### メニューリスト取得API
 
 ```
