@@ -45,7 +45,7 @@ POST
 
 ```
 GET
-/api/shops/{shop_id}/transaction/me
+/api/shops/{shop_id}/transactions/me
 ```
 
 </details>
