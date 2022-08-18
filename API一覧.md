@@ -1,9 +1,6 @@
 ## 概要
 
-これは本プロダクトのAPI仕様のドキュメントです。
-
 詳細については[swagger ui](https://api.abelab.dev/openhacku2022/swagger-ui/)を確認してください。
-
 
 ## 顧客向けAPI
 
