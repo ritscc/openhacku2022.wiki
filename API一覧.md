@@ -50,11 +50,11 @@ POST
 <details>
 <summary>取引</summary>
 
-#### 取引取得API
+#### ログイン取引取得API
 
 ```
 GET
-/api/shops/{shop_id}/transactions/me
+/api/transactions/me
 ```
 
 </details>
