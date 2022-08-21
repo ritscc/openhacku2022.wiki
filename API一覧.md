@@ -132,10 +132,18 @@ PUT
 GET
 /api/admin/shops/{shop_id}/transactions
 ```
+
 #### 取引取得API
 
 ```
 GET
+/api/admin/shops/{shop_id}/transactions/{transaction_id}
+```
+
+#### 取引削除API
+
+```
+DELETE
 /api/admin/shops/{shop_id}/transactions/{transaction_id}
 ```
 
