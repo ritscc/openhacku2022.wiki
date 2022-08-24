@@ -1,6 +1,6 @@
 ## 概要
 
-詳細については[swagger ui](https://api.abelab.dev/openhacku2022/swagger-ui/)を確認してください。
+詳細については[swagger ui](https://biwacode.abelab.dev/swagger-ui/index.html)を確認してください。
 
 ## 顧客向けAPI
 
