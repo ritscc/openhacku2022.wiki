@@ -1,6 +1,6 @@
 ## 概要
 
-詳細については[swagger ui](https://biwacode.abelab.dev/swagger-ui/index.html)を確認してください。
+詳細については[Swagger UI](https://biwacode.abelab.dev/swagger-ui/index.html)を確認してください。
 
 ## 顧客向けAPI
 
